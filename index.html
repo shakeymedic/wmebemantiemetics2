@@ -35,6 +35,10 @@
         }
     </style>
     <link rel="stylesheet" href="tailwind.bundle.css">
+<style id="a11y-fixes">
+/* Accessibility: text contrast of at least 4.5:1 (WCAG 2.2 AA 1.4.3) */
+html .text-red-600{color:#b91c1c}
+</style>
 </head>
 <body class="antialiased text-gray-800">
 
@@ -141,7 +145,7 @@
                     <svg class="w-6 h-6 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                 </div>
                 <div id="accordion-content-2" class="accordion-content p-6 pt-0">
-                    <div class="overflow-x-auto">
+                    <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Table, scroll sideways to see more">
                         <table class="w-full text-left">
                             <thead class="bg-gray-100">
                                 <tr>
@@ -195,7 +199,7 @@
                     <svg class="w-6 h-6 text-green-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                 </div>
                  <div id="accordion-content-3" class="accordion-content p-6 pt-0">
-                    <div class="overflow-x-auto">
+                    <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Table, scroll sideways to see more">
                         <table class="w-full text-left">
                             <thead class="bg-gray-100">
                                 <tr>
